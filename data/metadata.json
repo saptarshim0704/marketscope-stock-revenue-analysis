@@ -1,0 +1,92 @@
+{
+  "tesla_stock": {
+    "rows": 4149,
+    "columns": 8,
+    "column_names": [
+      "Date",
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "Volume",
+      "Dividends",
+      "Stock Splits"
+    ],
+    "start_date": "2010-06-29",
+    "end_date": "2026-12-24",
+    "duplicate_dates": 0,
+    "missing_close": 0,
+    "invalid_dates_removed": 0,
+    "source": "Yahoo Finance API (yfinance) \u2014 Ticker 'TSLA'",
+    "retrieved_at": "2026-12-28 13:04:26 UTC",
+    "is_cached": false,
+    "csv_path": "C:\\Users\\Saptarshi\\OneDrive\\python 1 st class\\mini project cors\\data\\tesla_stock.csv"
+  },
+  "tesla_revenue": {
+    "raw_rows": 54,
+    "rows": 53,
+    "columns": 2,
+    "column_names": [
+      "Date",
+      "Revenue"
+    ],
+    "dropped_rows": 1,
+    "missing_or_invalid_cells": 1,
+    "start_date": "2009-06-30",
+    "end_date": "2022-09-30",
+    "revenue_dtype": "float64",
+    "unit": "Millions of US Dollars ($M)",
+    "source": "Web Scraping (BeautifulSoup) \u2014 https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-PY0220EN-SkillsNetwork/labs/project/revenue.htm",
+    "source_url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-PY0220EN-SkillsNetwork/labs/project/revenue.htm",
+    "source_note": "Direct automated requests to macrotrends.net return HTTP 403 Forbidden; using the official Coursera IBM Data Science archived HTML table mirroring Macrotrends data.",
+    "http_status": 200,
+    "retrieved_at": "2026-12-28 13:04:30 UTC",
+    "is_cached": false,
+    "csv_path": "C:\\Users\\Saptarshi\\OneDrive\\python 1 st class\\mini project cors\\data\\tesla_revenue.csv"
+  },
+  "gme_stock": {
+    "rows": 6257,
+    "columns": 8,
+    "column_names": [
+      "Date",
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "Volume",
+      "Dividends",
+      "Stock Splits"
+    ],
+    "start_date": "2002-02-13",
+    "end_date": "2026-12-24",
+    "duplicate_dates": 0,
+    "missing_close": 0,
+    "invalid_dates_removed": 0,
+    "source": "Yahoo Finance API (yfinance) \u2014 Ticker 'GME'",
+    "retrieved_at": "2026-12-28 13:04:30 UTC",
+    "is_cached": false,
+    "csv_path": "C:\\Users\\Saptarshi\\OneDrive\\python 1 st class\\mini project cors\\data\\gme_stock.csv"
+  },
+  "gme_revenue": {
+    "raw_rows": 62,
+    "rows": 62,
+    "columns": 2,
+    "column_names": [
+      "Date",
+      "Revenue"
+    ],
+    "dropped_rows": 0,
+    "missing_or_invalid_cells": 0,
+    "start_date": "2005-01-31",
+    "end_date": "2020-04-30",
+    "revenue_dtype": "int64",
+    "unit": "Millions of US Dollars ($M)",
+    "source": "Web Scraping (BeautifulSoup) \u2014 https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-PY0220EN-SkillsNetwork/labs/project/stock.html",
+    "source_url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-PY0220EN-SkillsNetwork/labs/project/stock.html",
+    "source_note": "Direct automated requests to macrotrends.net return HTTP 403 Forbidden; using the official Coursera IBM Data Science archived HTML table mirroring Macrotrends data.",
+    "http_status": 200,
+    "retrieved_at": "2026-12-28 13:04:34 UTC",
+    "is_cached": false,
+    "csv_path": "C:\\Users\\Saptarshi\\OneDrive\\python 1 st class\\mini project cors\\data\\gme_revenue.csv"
+  }
+}
